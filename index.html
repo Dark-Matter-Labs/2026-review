@@ -139,6 +139,13 @@ blockquote cite{display:block;font-size:14px;font-weight:400;font-style:normal;c
 .send label{display:block;font-weight:600;margin-bottom:8px}
 .send textarea{width:100%;min-height:110px;font:16px/1.5 inherit;font-family:inherit;border-radius:10px;border:1px solid #4a4652;background:#111112;color:#fff;padding:10px}
 .pill{display:inline-block;border:1px solid var(--lilac);border-radius:99px;padding:8px 16px;background:var(--lilac);color:#111112;font-weight:600;margin-top:12px}
+.noteform{margin-top:22px;max-width:62ch;display:grid;gap:10px}
+.noteform label{font-weight:600}.noteform .opt{font-weight:400;color:var(--soft)}
+.noteform textarea,.noteform input{width:100%;font:inherit;font-size:16px;border-radius:10px;border:1px solid var(--rule);background:var(--field);color:var(--ink);padding:10px;margin-top:6px}
+.noteform textarea{min-height:140px;resize:vertical}
+.noteform :focus-visible{outline:2px solid var(--lilac-ink);outline-offset:2px}
+.nf-row{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.noteform .note{font-size:14px;color:var(--soft)}.noteform button{justify-self:start;cursor:pointer;font:inherit;font-weight:600}
 a.pill{display:inline-block;text-decoration:none}.pill.ghost{background:none;color:inherit}
 /* holiday */
 .holiday{position:relative;overflow:hidden}
@@ -412,8 +419,20 @@ main a:hover{text-decoration-thickness:2px}
 
 <section class="band" id="notes"><div class="wrap">
   <h2>Send us a note</h2>
-  <p class="lede" style="max-width:62ch">How did we do this year? What should we do more of next year? Tell us what you think, or tell us what we missed. The feedback goes to our shared inbox and we will be reviewing it when we come back from holidays in January (we might even post it on this website!). If you are at Dm, you can also use this to thank a colleague or a partner.</p>
-  <p style="margin-top:18px">Email us a note at <a href="mailto:info@darkmatterlabs.org?subject=A%20note%20on%202026%20in%20review">info@darkmatterlabs.org</a>.</p>
+  <p class="lede" style="max-width:62ch">Thank someone, tell us what you think, or tell us what we missed. You do not have to give your name. If you are at Dm, you can also use this to thank a colleague or a partner.</p>
+  <form class="noteform" name="notes" method="POST" action="https://dm-2026-notes.netlify.app/thank-you" netlify-honeypot="bot-field" data-netlify="true">
+    <input type="hidden" name="form-name" value="notes">
+    <p hidden><label>Leave this empty <input name="bot-field"></label></p>
+    <label for="n-msg">Your note</label>
+    <textarea id="n-msg" name="message" required maxlength="5000"></textarea>
+    <div class="nf-row">
+      <div><label for="n-name">Name <span class="opt">(optional)</span></label><input id="n-name" name="name" type="text" autocomplete="name" maxlength="200"></div>
+      <div><label for="n-email">Email <span class="opt">(optional, if you want a reply)</span></label><input id="n-email" name="email" type="email" autocomplete="email" maxlength="200"></div>
+    </div>
+    <p class="note">You can send this without a name or email. Read how we handle what you send in our <a href="https://darkmatterlabs.org/privacy-policy" target="_blank" rel="noopener">privacy policy</a>.</p>
+    <button class="pill" type="submit">Send your note</button>
+  </form>
+  <p class="note" style="margin-top:14px">Prefer email? Write to <a href="mailto:info@darkmatterlabs.org?subject=A%20note%20on%202026%20in%20review">info@darkmatterlabs.org</a>.</p>
 </div></section>
 
 <section class="band thanks"><div class="wrap">
