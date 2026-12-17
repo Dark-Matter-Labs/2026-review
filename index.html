@@ -88,7 +88,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .hbar i{display:block;height:14px;background:var(--ink);border-radius:3px}
 .hbar.hi i{background:var(--lilac)}
 .hbar b{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
-.cols{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:5px;align-items:end;height:170px}
+.cols{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:5px;align-items:end;height:170px}
 .cols div{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;font-size:12.5px;gap:4px}
 .cols i{display:block;width:100%;background:var(--ink);border-radius:3px 3px 0 0}
 .cols .hi i{background:var(--lilac)}
@@ -96,8 +96,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 .cal i{aspect-ratio:1;border-radius:2px;display:block}
 .cal span{color:var(--soft);line-height:1}
 .dumb{position:relative;height:66px;margin:8px 0}
-.ig{position:relative;height:0;padding-bottom:calc(125% + 262px);border-radius:10px;overflow:hidden;background:#fff}
-.ig iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.ig{container-type:inline-size;max-width:326px;margin:0 auto;border-radius:10px;overflow:hidden;background:#fff}
+.ig iframe{display:block;width:100%;height:670px;height:calc(125cqw + 262px);border:0}
 .side{display:grid;gap:20px;align-self:start}
 .reads ol{margin:0;padding-left:1.3em}
 .reads li{margin:0 0 14px;font-size:14px}
@@ -337,28 +337,28 @@ main a:hover{text-decoration-thickness:2px}
   <div class="stories">
     <article class="story"><div><h3>How people found us</h3>
       <p><a href="https://darkmatterlabs.org" target="_blank" rel="noopener">darkmatterlabs.org</a> had 71,000 visitors this year, who opened 169,000 pages. After the homepage, the most-visited pages were the feed (24,000 views), jobs (20,000), and the team page (20,000). People came to find out who we are as often as they came looking for a job with us.</p>
-      <p>Google sent 31,000 visitors, and 29,000 typed our address or followed a saved link. ChatGPT sent us 966 visitors and LinkedIn sent 993: an AI chatbot now points almost as many people our way as our biggest social network does.</p>
+      <p>Google sent 31,000 visitors, and 29,000 typed our address or followed a saved link. ChatGPT sent us 966 visitors and LinkedIn sent 993: an AI chatbot now points almost as many people our way as our biggest social network page does.</p>
       <p>More than a quarter of visitors were in the UK (27%), followed by the United States (14%), Germany (8%), and Spain (5%). Visitors spent 23 seconds on an average page.</p></div>
       <div class="chart"><h4>Where visitors came from</h4><div id="refs"></div><p class="note">Simple Analytics, 3 December 2025 to 2 December 2026.</p></div></article>
 
     <article class="story"><div><h3>Who read us</h3>
-      <p>Our Substack, Provocations, began in January 2025 with one subscriber. It started this year with 726 and has 1,558 today, more than twice as many. The best month was May, with 152 new subscribers. Three readers pay for it, though everything we post is free. Thank you, all 1,558 of you!</p>
-      <p>We published 12 long reads this year, each on both Medium and Substack. They had 12,700 views on Substack, and 7,200 views and 2,850 full reads on Medium. The Dm publication on Medium has 3,588 followers, up from two in December 2017.</p>
+      <p>Our Substack, Provocations, began in January 2025 with one subscriber. It started this year with 726 and has 1,570 today, more than twice as many. The best month was May, with 152 new subscribers. Three readers pay for it, though everything we post is free. Thank you, all 1,570 of you!</p>
+      <p>We published 12 long reads this year, each on both Medium and Substack. They had 12,860 views on Substack, and about 7,300 views and 2,900 reads on Medium. The Dm publication on Medium has 3,595 followers, up from just two 9 years ago, in December 2017.</p>
       <p>xCO started its own Substack, <a href="https://civilizationaloptionality.substack.com/">Expanding Civilizational Optionality</a>, this spring. It has had about 3,800 unique visitors and about 300 subscribers, with its busiest weeks in October and November. Half of those subscribers found it through Substack itself, and 51 came from LinkedIn.</p></div>
       <div class="side">
-      <div class="chart"><h4>Substack subscribers, 1 January to 11 December</h4>
-        <div class="dumb"><div class="line" style="left:46.6%;width:53.4%"></div><div class="dot" style="left:46.6%"></div><div class="dot" style="left:100%;background:var(--lilac)"></div><span class="lab" style="left:46.6%">726</span><span class="lab" style="left:calc(100% - 28px)">1,558</span></div>
+      <div class="chart"><h4>Substack subscribers, 1 January to 17 December</h4>
+        <div class="dumb"><div class="line" style="left:46.2%;width:53.8%"></div><div class="dot" style="left:46.2%"></div><div class="dot" style="left:100%;background:var(--lilac)"></div><span class="lab" style="left:46.2%">726</span><span class="lab" style="left:calc(100% - 28px)">1,570</span></div>
         <p class="note">Scale starts at zero. More than twice as many readers in eleven months.</p></div>
-      <div class="chart reads"><h4>Most-viewed long reads, Substack and Medium together</h4><div class="key"><span><i style="background:var(--ink)"></i>Substack</span><span><i style="background:var(--lilac)"></i>Medium</span></div><ol><li><a href="https://darkmatterlabs.substack.com/p/investing-in-the-human-side-of-the" target="_blank" rel="noopener">Investing in the Human Side of the Machine Age (Part 1)</a><div class="bar"><div class="track" role="img" aria-label="1,232 views on Substack and about 1,100 on Medium"><i class="s" style="width:52.8%"></i><i class="m" style="width:47.2%"></i></div><b>2,330</b></div></li><li><a href="https://darkmatterlabs.substack.com/p/visioning-without-execution-is-just" target="_blank" rel="noopener">Visioning without execution is just expensive dreaming</a><div class="bar"><div class="track" role="img" aria-label="1,119 views on Substack and 914 on Medium"><i class="s" style="width:48.0%"></i><i class="m" style="width:39.2%"></i></div><b>2,033</b></div></li><li><a href="https://darkmatterlabs.substack.com/p/dm-threads" target="_blank" rel="noopener">Dm Threads</a><div class="bar"><div class="track" role="img" aria-label="847 views on Substack and about 1,000 on Medium"><i class="s" style="width:36.3%"></i><i class="m" style="width:42.9%"></i></div><b>1,850</b></div></li><li><a href="https://darkmatterlabs.substack.com/p/securing-tomorrow-why-continuity" target="_blank" rel="noopener">Securing Tomorrow</a><div class="bar"><div class="track" role="img" aria-label="990 views on Substack and 796 on Medium"><i class="s" style="width:42.5%"></i><i class="m" style="width:34.1%"></i></div><b>1,786</b></div></li><li><a href="https://darkmatterlabs.substack.com/p/madrid-y-el-calor" target="_blank" rel="noopener">Madrid y el calor</a><div class="bar"><div class="track" role="img" aria-label="887 views on Substack and 782 on Medium"><i class="s" style="width:38.0%"></i><i class="m" style="width:33.5%"></i></div><b>1,669</b></div></li></ol></div>
+      <div class="chart reads"><h4>Most-viewed long reads, Substack and Medium together</h4><div class="key"><span><i style="background:var(--ink)"></i>Substack</span><span><i style="background:var(--lilac)"></i>Medium</span></div><ol><li><a href="https://darkmatterlabs.substack.com/p/investing-in-the-human-side-of-the" target="_blank" rel="noopener">Investing in the Human Side of the Machine Age (Part 1)</a><div class="bar"><div class="track" role="img" aria-label="1,233 views on Substack and about 1,100 on Medium"><i class="s" style="width:52.9%"></i><i class="m" style="width:47.1%"></i></div><b>2,330</b></div></li><li><a href="https://darkmatterlabs.substack.com/p/visioning-without-execution-is-just" target="_blank" rel="noopener">Visioning without execution is just expensive dreaming</a><div class="bar"><div class="track" role="img" aria-label="1,120 views on Substack and 919 on Medium"><i class="s" style="width:48.0%"></i><i class="m" style="width:39.4%"></i></div><b>2,039</b></div></li><li><a href="https://darkmatterlabs.substack.com/p/dm-threads" target="_blank" rel="noopener">Dm Threads</a><div class="bar"><div class="track" role="img" aria-label="847 views on Substack and about 1,000 on Medium"><i class="s" style="width:36.3%"></i><i class="m" style="width:42.9%"></i></div><b>1,850</b></div></li><li><a href="https://darkmatterlabs.substack.com/p/securing-tomorrow-why-continuity" target="_blank" rel="noopener">Securing Tomorrow</a><div class="bar"><div class="track" role="img" aria-label="994 views on Substack and 800 on Medium"><i class="s" style="width:42.6%"></i><i class="m" style="width:34.3%"></i></div><b>1,794</b></div></li><li><a href="https://darkmatterlabs.substack.com/p/madrid-y-el-calor" target="_blank" rel="noopener">Madrid y el calor</a><div class="bar"><div class="track" role="img" aria-label="889 views on Substack and 783 on Medium"><i class="s" style="width:38.1%"></i><i class="m" style="width:33.6%"></i></div><b>1,672</b></div></li></ol></div>
       </div></article>
 
     <article class="story"><div><h3>Who followed us</h3>
-      <p>On LinkedIn, 5,160 people followed us between January and November, and our posts were seen 194,000 times. The page had 36,939 followers on 7 December. January was very quiet, with 1,316 views all month. In contrast, March had 41,000.</p>
+      <p>On LinkedIn, 5,358 new people started following us between January and mid-December, and our posts were seen 202,880 times. The page had 37,082 followers on 17 December. January was very quiet, with 1,316 views all month. In contrast, March had 41,000.</p>
       <p>Our most-talked-about post was October’s <a href="https://www.linkedin.com/feed/update/urn:li:activity:7519005006100852739">‘Learning to build the infrastructure of a learning organisation’</a>. It described what xCO and Dm have been building with LLMs, AI agents, shared skills, and a wiki structure, and drew 218 reactions and 32 comments.</p>
-      <p>Our most-seen post (19,394 views) was the <a href="https://www.linkedin.com/posts/policy-innovation-expert-share-7472609377754075136-0e8b/">Policy Innovation Expert</a> role for NetZeroCities on 16 June, which also brought our best day for new followers: 95 in one day. Most of our followers are in London (4,641), then the Randstad in the Netherlands (1,721), Berlin (1,215), Copenhagen (834), and New York (768).</p>
+      <p>Our most-seen post (19,439 views) was the <a href="https://www.linkedin.com/posts/policy-innovation-expert-share-7472609377754075136-0e8b/">Policy Innovation Expert</a> role for NetZeroCities on 16 June, which also brought our best day for new followers: 95 in one day. Most of our followers are in London (4,646), then the Randstad in the Netherlands (1,718), Berlin (1,220), Copenhagen (832), and New York (769).</p>
       <p>Instagram has 7,798 followers. The most-seen post was a collaboration: Civic Square’s <a href="https://www.instagram.com/p/DfZdjltjbRr/" target="_blank" rel="noopener">Neighbourhood Public Square post</a> on 6 November, which we shared, with 28,000 views and 1,100 likes. Neighbourhood Public Square is Civic Square’s new development in Birmingham. Of our own posts, the one people kept was <a href="https://www.instagram.com/p/DZuYptyCOV_/" target="_blank" rel="noopener">‘Visioning without execution is just expensive dreaming’</a>, saved 187 times, more than any other this year.</p></div>
       <div class="side">
-      <div class="chart"><h4>LinkedIn views of our posts, by month</h4><div class="cols" id="li"></div><p class="note">LinkedIn page analytics, impressions, January to November.</p></div>
+      <div class="chart"><h4>LinkedIn views of our posts, by month</h4><div class="cols" id="li"></div><p class="note">LinkedIn page analytics, impressions, 1 January to 15 December.</p></div>
       <div class="chart"><h4>Our most-saved Instagram post of the year</h4><div class="ig"><iframe src="https://www.instagram.com/p/DZuYptyCOV_/embed/" title="Instagram post: Visioning without execution is just expensive dreaming" loading="lazy" scrolling="no" allowtransparency="true"></iframe></div><p class="note">Saved 187 times. <a href="https://www.instagram.com/p/DZuYptyCOV_/" target="_blank" rel="noopener">The post on Instagram</a></p></div>
       </div></article>
 
@@ -440,15 +440,11 @@ main a:hover{text-decoration-thickness:2px}
   <p style="margin-top:16px">To the cities and communities who let us work alongside them. To the funders and partners who backed work and shared the risk with us. To our alumni, and everyone who read, engaged, or commented on what we shared with the world this year: <span id="ty" tabindex="0">thank you</span> 🙏🏼 See you in 2027.</p>
   <p>Dark Matter Labs</p>
 
-  <figure class="card27"><video id="card27" src="img/card-2027.mp4" poster="img/card-2027.jpg" width="508" height="360" autoplay muted loop playsinline preload="metadata" aria-label="Animated card: 2026 turns into 2027. Thank you for expanding horizons with us. Dark Matter Labs"></video></figure>
-  <script>if(matchMedia('(prefers-reduced-motion: reduce)').matches){const v=document.getElementById('card27');v.removeAttribute('autoplay');v.pause()}</script>
-
   <div class="credits">
     <h3>Credits</h3>
     <dl>
       <dt>Written and designed by</dt><dd>Gurden Batra</dd>
       <dt>Reviewed and edited by</dt><dd>Eunsoo Lee &amp; Annette Dhami</dd>
-      <dt>2027 card by</dt><dd>Anahat Kaur</dd>
       <dt>Conditions built by</dt><dd>Everyone at Dark Matter Labs, and the partners named on this page</dd>
     </dl>
     <p class="note" style="font-size:13px;color:var(--soft);margin-top:14px">Parts of this page were drafted with the help of AI tools such as Claude. The research, values and judgements are those of the people named here.</p>
@@ -480,8 +476,8 @@ $('#dlgClose').onclick=()=>dlg.close();
 /* charts */
 const refs=[['Google',31000],['Direct',29000],['Bing',1700],['Ecosia',1200],['DuckDuckGo',1000],['LinkedIn',993],['chatgpt.com',966]];
 $('#refs').innerHTML=refs.map(([n,v])=>`<div class="hbar ${n==='chatgpt.com'?'hi':''}"><span>${n}</span><i style="width:${Math.max(1.2,v/310)}%"></i><b>${v.toLocaleString('en-GB')}</b></div>`).join('');
-const li=[['J',1316],['F',3254],['M',41022],['A',24870],['M',19425],['J',22697],['J',10302],['A',16667],['S',21985],['O',23753],['N',8847]];
-$('#li').innerHTML=li.map(([m,v],i)=>`<div class="${i===2?'hi':''}" title="${v.toLocaleString('en-GB')} views">${i===2?'<b>41k</b>':''}<i style="height:${v/41022*100*.82}%"></i><span>${m}</span></div>`).join('');
+const li=[['J',1316],['F',3254],['M',41017],['A',24859],['M',19424],['J',22698],['J',10302],['A',16664],['S',21984],['O',23717],['N',8857],['D',8788]];
+$('#li').innerHTML=li.map(([m,v],i)=>`<div class="${i===2?'hi':''}" title="${v.toLocaleString('en-GB')} views">${i===2?'<b>41k</b>':''}<i style="height:${v/41017*100*.82}%"></i><span>${m}</span></div>`).join('');
 
 /* months */
 
