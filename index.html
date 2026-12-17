@@ -649,7 +649,7 @@ $('#dino').onclick=()=>secret('dino','🦕 Ten years old, and still curious.');
  const year=document.getElementById('shYear');
  const btns=MON.map((m,i)=>{const ks=ev.map((e,k)=>e.mi===i?k:-1).filter(k=>k>=0),b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed','false');
   b.setAttribute('aria-label',`${m}, ${ks.length?ks.length+(ks.length>1?' times':' time'):'nothing'}`);if(!ks.length)b.disabled=true;
-  b.innerHTML=`<span class="dots">${ks.map(k=>`<i data-k="${k}"></i>`).join('')}</span><span aria-hidden="true">${m[0]}</span>`;b.onclick=()=>pick({month:i});year.appendChild(b);return b});
+  b.innerHTML=`<span class="dots">${ks.map(k=>`<i data-k="${k}"></i>`).join('')}</span><span aria-hidden="true">${i+1}</span>`;b.onclick=()=>pick({month:i});year.appendChild(b);return b});
  const det=document.getElementById('shDetail');let st={};
  const pick=n=>{st=(n.month!=null&&st.month===n.month)||(n.place&&st.place===n.place)?{}:n;render()};
  const render=()=>{const on=k=>st.month!=null?ev[k].mi===st.month:st.place?ev[k].place===st.place:false,f=st.month!=null||!!st.place;
