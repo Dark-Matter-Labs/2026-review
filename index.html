@@ -41,6 +41,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 .mast .wrap{position:relative}
 .topline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center;font-size:15px;color:#c9c4d3}
 .topline b{color:#fff;font-size:18px;letter-spacing:-.01em}
+.mast-logo{display:block;height:30px;width:auto}
+@media(max-width:600px){.mast-logo{height:26px}}
 .issue{background:none;border:1px solid #4a4652;border-radius:99px;padding:2px 10px;color:#fff}
 .issue:hover,.issue:focus-visible{border-color:var(--lilac)}
 .hero{display:grid;gap:24px;margin-top:clamp(28px,5vw,64px);align-items:end}
@@ -305,7 +307,7 @@ main a:hover{text-decoration-thickness:2px}
 <header class="mast band" id="mast" aria-label="Masthead">
   <div class="wrap">
     <div class="topline">
-      <b>Dark Matter Labs</b>
+      <img class="mast-logo" src="img/dm-logo-white.svg" alt="Dark Matter Labs" width="127" height="30">
       <span>2026 in review</span>
     </div>
     <div class="hero">
