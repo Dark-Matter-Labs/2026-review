@@ -128,7 +128,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 /* brief */
 .brief{display:grid;gap:28px 48px;margin-top:20px}
 @media(min-width:860px){.brief{grid-template-columns:1fr 1fr}}
-.brief article{border-top:2px solid var(--ink);padding-top:14px}
+.brief article{border-top:1px solid var(--rule);padding-top:18px}
 blockquote{margin:6px 0 14px;font-weight:700;font-size:30px;line-height:1.1}
 blockquote cite{display:block;font-size:14px;font-weight:400;font-style:normal;color:var(--soft);margin-top:6px}
 /* reflect */
@@ -246,7 +246,7 @@ main a:hover{text-decoration-thickness:2px}
 .fp-key{display:none;list-style:none;padding:0;margin:12px 0 0;font-size:14px}
 .fp-key li{display:flex;gap:10px;align-items:center;margin:6px 0}
 .fp-key i{width:14px;height:14px;border-radius:2px;flex:none}
-@media(max-width:600px){.heads{grid-template-columns:1fr;gap:12px}.heads>div{display:grid;grid-template-columns:3.6em 1fr;gap:14px;align-items:baseline}.heads .big{font-size:30px}.heads span{margin-top:0}.ten{font-size:140px}.fp-key{display:block}.chart svg .lg{display:none}.months li{grid-template-columns:1fr;gap:2px}.months b{font-size:22px}td:first-child{padding-right:16px}.issue,.chip{padding:6px 12px}.how summary{padding:8px 0}.cards{gap:10px}.card .big{font-size:32px}.card .big.long{font-size:25px}.ten{font-size:96px}}
+@media(max-width:600px){.heads{grid-template-columns:1fr;gap:12px}.heads>div{display:grid;grid-template-columns:3.6em 1fr;gap:14px;align-items:baseline}.heads .big{font-size:30px}.heads span{margin-top:0}.ten{font-size:140px}.chart svg .lg{display:none}#fpSvg .lg{display:inline}.months li{grid-template-columns:1fr;gap:2px}.months b{font-size:22px}td:first-child{padding-right:16px}.issue,.chip{padding:6px 12px}.how summary{padding:8px 0}.cards{gap:10px}.card .big{font-size:32px}.card .big.long{font-size:25px}.ten{font-size:96px}}
 @media(max-width:600px){.card{height:144px}.face{padding:12px}.card .what{font-size:13.5px}.ten{text-align:left}.hbar{grid-template-columns:6em minmax(0,1fr) auto}.covers{grid-template-columns:repeat(2,minmax(0,1fr))}td{padding:7px 4px}}
 .road{columns:3 260px;column-gap:14px;margin-top:22px}.road figure{break-inside:avoid;margin:0 0 14px}.road img{display:block;width:100%;height:auto;border-radius:10px}.road figcaption{font-size:14px;color:var(--soft);padding-top:6px}
 @media(max-width:600px){.road{columns:2;column-gap:10px}.road figure{margin-bottom:10px}.road figcaption{font-size:13px;line-height:1.35}}
@@ -345,7 +345,7 @@ main a:hover{text-decoration-thickness:2px}
     <article><h3>Completed this year</h3><p><a href="https://lund.se/nyheter/aktuellt/tank-om...-lund-2035" target="_blank" rel="noopener">What if… Lund 2035</a> brought together 48 people from almost every municipal department in the city. The six scenarios we developed through that process went on show in Lund City Hall in April, and <a href="https://darkmatterlabs.substack.com/p/visioning-without-execution-is-just" target="_blank" rel="noopener">our write-up</a> became our favourite Instagram piece. <a href="https://darkmatterlabs.org/feed/findhorn-watershed-moray-firth-bioregion" target="_blank" rel="noopener">M2M Findhorn</a> ended in February as the first prototype of an agreement across a whole bioregion. The first phase of the <a href="https://food.darkmatterlabs.org/" target="_blank" rel="noopener">Camden food mission</a> wrapped up, and in August we gathered 40 people for a Future Food Dinner.</p></article>
     <article><h3>Taken up by others</h3><p>In Croydon, 50 local adaptation measures now sit in the Climate Risk section of the <a href="https://darkmatterlabs.substack.com/p/building-climate-resilience-in-croydon" target="_blank" rel="noopener">Croydon Observatory</a>, and the source code for the geospatial data processing and visualisation project is open on <a href="https://github.com/Dark-Matter-Labs/croydon_adaptation_plan" target="_blank" rel="noopener">GitHub</a>. Our work with <a href="https://89up.org/" target="_blank" rel="noopener">89up</a> on vacant properties is said to have influenced the latest UK Budget on social housing. Seven architecture schools invited us to teach <a href="https://darkmatterlabs.org/initiatives/extraction-zero" target="_blank" rel="noopener">X0</a>, which is our mission to transition the built environment away from extractive practices. In October, the mayor of Renca presented our park study at a <a href="https://www.caf.com/es/actualidad/eventos/el-valor-economico-de-la-naturaleza-urbana-resultados-de-la-valoracion-de-servicios-ecosistemicos-del-parque-metropolitano-cerros-de-renca/" target="_blank" rel="noopener">CAF webinar</a>.</p></article>
   </div>
-  <h3 style="margin-top:40px;border-top:2px solid var(--ink);padding-top:14px">Where we showed up or brought people together</h3>
+  <h3 style="margin-top:40px;border-top:1px solid var(--rule);padding-top:18px">Where we showed up or brought people together</h3>
   <p class="soft" style="margin-top:4px;max-width:none">Members of Dm showed up at least 32 times, in 21 places, including in podcasts such as <a href="https://www.thegreatsimplification.com/episode/238-indy-johar" target="_blank" rel="noopener">The Great Simplification</a> and <a href="https://www.youtube.com/watch?v=eDdUyT8DUYM" target="_blank" rel="noopener">Democracy Innovators</a>. Thank you to everyone who invited us, and those who came to gatherings we organised.</p>
   <div class="sh" id="sh">
     <div class="sh-panel sh-eu"><h4>Europe</h4><svg id="shEu" aria-label="Map of Europe with the places we showed up"></svg></div>
@@ -437,9 +437,9 @@ main a:hover{text-decoration-thickness:2px}
           <rect x="216.8" y="226.8" width="53.2" height="53.2" style="fill:none;stroke:var(--lilac);stroke-width:2"/>
           <text x="184.3" y="223.0" text-anchor="middle" class="lg" style="fill:var(--bg);font-size:13px">trains</text>
           <text x="243.4" y="218.8" text-anchor="middle" class="lg" style="fill:var(--bg);font-size:13px">hotels</text>
-          <rect x="296" y="150" width="29.2" height="29.2" style="fill:var(--lilac)"/><text class="lg" x="336" y="160" style="fill:var(--ink);font-size:14px;font-weight:600">Google Workspace<tspan x="336" dy="16" style="font-weight:400">277 kg</tspan></text>
-          <rect x="296" y="205" width="24.8" height="24.8" style="fill:var(--lilac)"/><text class="lg" x="336" y="214" style="fill:var(--ink);font-size:14px;font-weight:600">AI<tspan x="336" dy="16" style="font-weight:400">~200 kg (est.)</tspan></text>
-          <rect x="296" y="268" width="6.4" height="6.4" style="fill:var(--lilac)"/><text class="lg" x="336" y="274" style="fill:var(--ink);font-size:14px;font-weight:600">Website<tspan x="336" dy="16" style="font-weight:400">13.5 kg</tspan></text>
+          <g class="fp-row"><rect x="296" y="150" width="29.2" height="29.2" style="fill:var(--lilac)"/><text class="lg" x="336" y="160" style="fill:var(--ink);font-size:14px;font-weight:600">Google Workspace<tspan x="336" dy="16" style="font-weight:400">277 kg</tspan></text></g>
+          <g class="fp-row"><rect x="296" y="205" width="24.8" height="24.8" style="fill:var(--lilac)"/><text class="lg" x="336" y="214" style="fill:var(--ink);font-size:14px;font-weight:600">AI<tspan x="336" dy="16" style="font-weight:400">~200 kg (est.)</tspan></text></g>
+          <g class="fp-row"><rect x="296" y="268" width="6.4" height="6.4" style="fill:var(--lilac)"/><text class="lg" x="336" y="274" style="fill:var(--ink);font-size:14px;font-weight:600">Website<tspan x="336" dy="16" style="font-weight:400">13.5 kg</tspan></text></g>
         </svg>
         <ul class="fp-key"><li><i style="background:var(--ink)"></i>Travel, booked through Perk: 25.5 tonnes</li><li><i style="border:2px solid var(--lilac)"></i>Inside it: hotels 0.9 t, trains 0.8 t</li><li><i style="background:var(--lilac)"></i>Google Workspace: 277 kg</li><li><i style="background:var(--lilac)"></i>AI: ~200 kg (est.)</li><li><i style="background:var(--lilac)"></i>Website: 13.5 kg</li></ul>
         <p class="note">Areas are to scale. Workspace, AI, and the website together come to about 2% of the travel booked through Perk, which is itself a floor.</p></div></article>
@@ -494,7 +494,7 @@ main a:hover{text-decoration-thickness:2px}
   <p>Dark Matter Labs</p>
 
   <figure class="card27"><video id="card27" src="img/thank-you-card-2027.mp4" poster="img/thank-you-card-2027.jpg" width="720" height="900" muted loop playsinline controls preload="none" aria-label="Animated thank-you card: 2026 turns into 2027 over a glowing globe, with the names of projects such as FreeLand, xCO, Retrofit Reimagined and the Camden Food Partnership. With gratitude, Dark Matter Labs"></video></figure>
-  <script>{const f=document.getElementById('fpSvg'),m=matchMedia('(max-width:600px)'),fit=()=>f&&f.setAttribute('viewBox',m.matches?'0 0 326 300':'0 0 470 300');fit();m.addEventListener('change',fit)}</script>
+  <script>{const f=document.getElementById('fpSvg'),m=matchMedia('(max-width:600px)'),rows=f?[...f.querySelectorAll('.fp-row')]:[],to=['translate(-296 162)','translate(-296 156)','translate(-296 144)'],fit=()=>{if(!f)return;f.setAttribute('viewBox',m.matches?'0 0 290 444':'0 0 470 300');rows.forEach((g,i)=>m.matches?g.setAttribute('transform',to[i]):g.removeAttribute('transform'))};fit();m.addEventListener('change',fit)}</script>
   <script>{const v=document.getElementById('card27');if(v&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){let done=0;new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!done){done=1;v.play().catch(()=>{})}}),{threshold:.4}).observe(v)}}</script>
 
   <div class="credits">
