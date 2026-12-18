@@ -166,7 +166,7 @@ td:first-child{white-space:nowrap;font-weight:600;padding-left:0}
 .asks li{margin:6px 0}
 /* footer */ .credits{margin-top:48px;padding-top:24px;border-top:1px solid var(--rule);max-width:62ch}.credits h3{font-size:20px}.credits dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:12px 0 0;font-size:15px}.credits dt{color:var(--soft)}.credits dd{margin:0}
 .thanks .big{font-size:clamp(64px,13vw,180px);letter-spacing:-.04em}
-.card27{margin:36px 0 0;max-width:720px}.card27 video{display:block;width:100%;height:auto;border-radius:14px;background:#000}
+.card27{margin:36px 0 0;max-width:420px}.card27 video{display:block;width:100%;height:auto;border-radius:14px;background:#000}
 #ty{border-bottom:3px solid var(--lilac);cursor:help}
 footer{position:relative;overflow:hidden;font-size:14px;color:#c9c4d3}
 .dino{position:absolute;bottom:6px;left:-80px;width:64px;height:40px;background:none;border:0;padding:0;animation:walk 38s linear infinite}
@@ -489,12 +489,16 @@ main a:hover{text-decoration-thickness:2px}
   <p style="margin-top:16px">To the cities and communities who let us work alongside them. To the funders and partners who backed work and shared the risk with us. To our alumni, and everyone who read, engaged, or commented on what we shared with the world this year: <span id="ty" tabindex="0">thank you</span> 🙏🏼 See you in 2027.</p>
   <p>Dark Matter Labs</p>
 
+  <figure class="card27"><video id="card27" src="img/thank-you-card-2027.mp4" poster="img/thank-you-card-2027.jpg" width="1080" height="1350" muted loop playsinline controls preload="none" aria-label="Animated thank-you card: 2026 turns into 2027 over a glowing globe, with the names of projects such as FreeLand, xCO, Retrofit Reimagined and the Camden Food Partnership. With gratitude, Dark Matter Labs"></video></figure>
+  <script>{const v=document.getElementById('card27');if(v&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){let done=0;new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!done){done=1;v.play().catch(()=>{})}}),{threshold:.4}).observe(v)}}</script>
+
   <div class="credits">
     <h3>Credits</h3>
     <dl>
       <dt>Written and developed by</dt><dd>Gurden Batra and Eunsoo Lee</dd>
       <dt>Conditions built by</dt><dd>Everyone at Dark Matter Labs, and the partners named on this page</dd>
-      <dt>Reviewed and edited by</dt><dd>Amelia Kuch, Eunji Kang, Sofia Valentini, Maria Klint, Maxime Cunin, Annette Dhami, Siddhi Ashar, Prateek Shankar, Jack Minchella</dd>
+      <dt>Reviewed and edited by</dt><dd>Amelia Kuch, Eunji Kang, Sofia Valentini, Maria Klint, Maxime Cunin, Annette Dhami, Siddhi Ashar, Prateek Shankar, Jack Minchella, Louise Borreani, Olaf Lewitz, Malik Lakoubay, Alicia Carvajal Rowan, Ana Méndez de Andés</dd>
+      <dt>Thank you card video developed by</dt><dd>Anahat Kaur and Indy Johar</dd>
     </dl>
     <p class="note" style="font-size:13px;color:var(--soft);margin-top:14px">Parts of this document were drafted with the assistance of AI tools like Claude and reviewed/edited by humans; the underlying research, values, and judgements remain those of the human contributors named in this lineage.</p>
   </div>
