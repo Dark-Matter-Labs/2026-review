@@ -26,7 +26,10 @@ a{color:var(--lilac-ink)}
 h1,h2,h3,.big{font-weight:700;letter-spacing:-.02em;line-height:1.05;margin:0}
 h2{font-size:clamp(40px,6.4vw,84px);letter-spacing:-.03em}
 h3{font-size:26px;margin-bottom:10px}
-p{margin:0 0 14px;max-width:68ch}
+p{margin:0 0 14px;max-width:68ch;text-wrap:pretty}
+h1,h2,h3,.big{text-wrap:balance}
+a{text-underline-offset:.18em;text-decoration-thickness:1px}
+main section>.wrap h2::before{content:"";display:block;width:44px;height:4px;border-radius:2px;background:var(--lilac);margin-bottom:clamp(18px,2vw,26px)}
 button{font:inherit;color:inherit;cursor:pointer}
 .band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1240px;margin-inline:auto}
@@ -81,7 +84,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .story{display:grid;gap:28px;border-top:1px solid var(--rule);padding-top:28px}
 .story h3{font-size:clamp(30px,3.6vw,48px);margin-bottom:16px}
 @media(min-width:860px){.story{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px}}
-.chart{background:var(--field);border-radius:14px;padding:18px;align-self:start}
+.chart{background:var(--bg);border-radius:14px;padding:20px;align-self:start}
 .chart h4{margin:0 0 12px;font-size:17px;font-weight:600}
 .chart .note{font-size:13px;color:var(--soft);margin-top:10px}
 .hbar{display:grid;grid-template-columns:7.5em minmax(0,1fr) auto;gap:10px;align-items:center;font-size:14px;margin:6px 0}
@@ -165,6 +168,7 @@ td:first-child{white-space:nowrap;font-weight:600;padding-left:0}
 .asks{padding-left:1.1em}
 .asks li{margin:6px 0}
 /* footer */ .credits{margin-top:48px;padding-top:24px;border-top:1px solid var(--rule);max-width:62ch}.credits h3{font-size:20px}.credits dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:12px 0 0;font-size:15px}.credits dt{color:var(--soft)}.credits dd{margin:0}
+@media(max-width:600px){.credits dl{grid-template-columns:1fr;gap:0}.credits dt{font-size:13px;margin-top:12px}.credits dt:first-child{margin-top:0}}
 .thanks .big{font-size:clamp(64px,13vw,180px);letter-spacing:-.04em}
 .card27{margin:36px 0 0;max-width:420px}.card27 video{display:block;width:100%;height:auto;border-radius:14px;background:#000}
 #ty{border-bottom:3px solid var(--lilac);cursor:help}
@@ -288,7 +292,7 @@ main a:hover{text-decoration-thickness:2px}
 .sh-detail .hint .ph{display:none}
 .sh-all{margin-top:18px}
 .sh-all summary{cursor:pointer;color:var(--lilac-ink);font-size:15.5px}
-@media(max-width:720px){.sh{grid-template-columns:1fr;grid-template-areas:"year" "detail"}.sh-eu,.sh-world{display:none}.sh-detail .hint .pc{display:none}.sh-detail .hint .ph{display:inline}.sh-detail li{grid-template-columns:1fr;gap:0}.sh-detail li b{font-size:14px}}
+@media(max-width:720px){.sh{grid-template-columns:1fr;grid-template-areas:"year" "detail"}.sh-eu,.sh-world{display:none}.sh-detail .hint .pc{display:none}.sh-detail{min-height:0}.sh-all{margin-top:12px}.sh-detail .hint .ph{display:inline}.sh-detail li{grid-template-columns:1fr;gap:0}.sh-detail li b{font-size:14px}}
 @media(prefers-reduced-motion:reduce){.sh .pt circle,.sh .pt text,.sh-year .dots i{transition:none}}
 </style>
 </head>
